@@ -1,19 +1,19 @@
 {
-  "version": "0.31.0",
+  "version": "0.31.1",
   "description": "A Rust-native release automation tool",
   "homepage": "https://github.com/tj-smith47/anodizer",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tj-smith47/anodizer/releases/download/v0.31.0/anodizer-0.31.0-windows-amd64.zip",
-      "hash": "445d7ffd2e4bf984d142264882cdf2bc2b700e98770061fdffc9940e330b7162",
+      "url": "https://github.com/tj-smith47/anodizer/releases/download/v0.31.1/anodizer-0.31.1-windows-amd64.zip",
+      "hash": "b4fe3cad558446d6ab9bbe99517328cbd82081f8ad51351ce5581b89698c088c",
       "bin": [
         "anodizer.exe"
       ]
     },
     "arm64": {
-      "url": "https://github.com/tj-smith47/anodizer/releases/download/v0.31.0/anodizer-0.31.0-windows-arm64.zip",
-      "hash": "b49ed8655bae021172f09047336324ba4f2a952243ab33411d22917e6b7973bd",
+      "url": "https://github.com/tj-smith47/anodizer/releases/download/v0.31.1/anodizer-0.31.1-windows-arm64.zip",
+      "hash": "f6d3fe9c40141aaab8d5d443c72faf1340a0b93c012844f0b7728990d9d6f54d",
       "bin": [
         "anodizer.exe"
       ]
